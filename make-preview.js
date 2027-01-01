@@ -30,6 +30,6 @@ const html = text.replace(/^\[본문\]\n+/m, '').trim().split(/\n{2,}/).map(bloc
 fs.writeFileSync(path.join(dir, 'preview.html'), `<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>글 미리보기</title><style>
 body{margin:0 auto;max-width:640px;padding:32px 20px 64px;background:#fff;color:#222;font:17px/1.8 -apple-system,"Apple SD Gothic Neo","Malgun Gothic",Pretendard,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 h1{font-size:28px;line-height:1.4;margin:0 0 32px}h2{font-size:22px;line-height:1.4;margin:48px 0 12px}p{white-space:pre-line;margin:0 0 20px}
-img{display:block;width:100%;margin:24px 0;border:1px solid #e5e5e5}.slide{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.slide img{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start}.hint{font-size:14px;color:#666;text-align:center;margin:8px 0 28px}.check{background:#fff3c4;padding:14px 16px}</style>
+img{box-sizing:border-box;display:block;width:100%;margin:24px 0;border:1px solid #e5e5e5}.slide{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.slide img{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start}.hint{font-size:14px;color:#666;text-align:center;margin:8px 0 28px}.check{background:#fff3c4;padding:14px 16px}</style>
 ${html}</html>`);
 console.log(`${dir}/preview.html (슬라이드 ${slides}장, 본문 ${singles}장)`);
