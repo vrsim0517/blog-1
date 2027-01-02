@@ -21,3 +21,7 @@
 뉴스는 기사 문장이나 보도사진을 그대로 쓰지 않고, 사실만 새로 정리해 출처를 적습니다.
 
 글꼴: Pretendard (SIL OFL 1.1, `fonts/Pretendard-LICENSE.txt`)
+
+## 뉴스카드 만들기 프로그램
+
+`app/index.html`을 브라우저로 열면 됩니다. 글을 고치면 바로 보이고 PNG로 저장합니다. 기사로 초안을 만드는 기능은 Claude에 게시한 페이지에서만 나옵니다.
