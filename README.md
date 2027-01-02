@@ -11,6 +11,8 @@
 
     node make-cards.js posts/2027-01-01-tteokguk
 
+`post.json`에 `single`을 적으면 한 장짜리 카드 `one-card.png`(1080×1350)도 함께 만듭니다.
+
 글 미리보기 만들기:
 
     node make-preview.js posts/2027-01-01-tteokguk
